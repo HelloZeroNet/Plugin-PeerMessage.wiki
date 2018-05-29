@@ -9,5 +9,5 @@
   - [[Signatures|Tutorials ‐ Signatures]]
   - [[Hubs|Tutorials ‐ Hubs]]
 - Implementation examples
-  - [KxoID](https://github.com/krixano/KxoNetwork) - [@krixano](https://github.com/krixano)
-  - [[IPX]] - @Git Center aka [@imachug](https://github.com/imachug)
+  - [KxoID](https://github.com/krixano/KxoNetwork)
+  - [[IPX]]
