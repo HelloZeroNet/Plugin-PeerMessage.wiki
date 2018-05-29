@@ -10,7 +10,6 @@ Arguments:
 2. `privatekey=None` - how to sign the message (see below).
 3. `peer_count=5` - the count of peers to connect to.
 4. `immediate=False` - if *True* and the browser is closed, the message will be saved in memory and flushed to browser when the site is opened.
-5. `timeout=60` - seconds to wait till result. Doesn't do anything. Good ol' backward compatibility. -**PeerMessage** developer
 
 ### `peerSend`
 
