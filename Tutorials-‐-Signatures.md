@@ -1,3 +1,5 @@
+This tutorial is splitted into 3 parts, each adding more features. If you just want to get correct code, check out the last part.
+
 This is what we'll get when we finish this tutorial:
 
 ```
