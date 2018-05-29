@@ -8,3 +8,8 @@
 1. [[Simple chat|Tutorials ‐ Simple chat]] - This will help you create a simple chat using **PeerMessage** plugin.
 2. [[Signatures|Tutorials ‐ Signatures]] - This will let you check messages' author.
 3. [[Hubs|Tutorials ‐ Hubs]] - This will tell you how to create P2P hubs and avoid by-design issues.
+
+
+## Docs
+
+- [[External API]]
