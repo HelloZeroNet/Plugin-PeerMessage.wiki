@@ -51,4 +51,4 @@ So, the simpliest solution is: just create empty [[p2p.json]] in merger site's r
 
 Notice that it must be valid JSON to avoid parsing errors, however, it shouldn't be valid [[p2p.json]] - i.e. it shouldn't contain `"filter"` property. You won't be able to send messages to this very site, but you'll be able to receive messages from `peerReceive` channel.
 
-All the code left is the same as in the previous tutorial ([[Tutorials ‐ Signatures|Signatures]]). However, you'll also get `"site"` property equal to `HUB_ADDRESS`.
+All the code left is the same as in the previous tutorial ([[Signatures|Tutorials ‐ Signatures]]). However, you'll also get `"site"` property equal to `HUB_ADDRESS`.
