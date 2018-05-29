@@ -9,9 +9,8 @@ Arguments:
 1. `message` - the string/object/anything you want to broadcast.
 2. `privatekey=None` - how to sign the message (see below).
 3. `peer_count=5` - the count of peers to connect to.
-4. `broadcast=True` - broadcast to all the network. If *False*, only connect to some `peer_count` peers and don't ask them to broadcast further. ~~To be honest, I don't know why this option is needed. -**PeerMessage** developer~~
-5. `immediate=False` - if *True* and the browser is closed, the message will be saved in memory and flushed to browser when the site is opened.
-6. `timeout=60` - seconds to wait till result. Doesn't do anything. Good ol' backward compatibility. -**PeerMessage** developer
+4. `immediate=False` - if *True* and the browser is closed, the message will be saved in memory and flushed to browser when the site is opened.
+5. `timeout=60` - seconds to wait till result. Doesn't do anything. Good ol' backward compatibility. -**PeerMessage** developer
 
 ### `peerSend`
 
