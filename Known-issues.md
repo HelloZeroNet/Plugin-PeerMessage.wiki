@@ -8,7 +8,7 @@ Now pretend that most peers don't have the plugin. E.g. **B**, **C**, **D**, **E
 
 > ### The story of "SystemPing" name
 >
-> I think the first guy to use SystemPing word was @Thunder33345 ([see here](https://github.com/HelloZeroNet/ZeroNet/pull/1430#issuecomment-390461232)). Basically, the idea was the following:
+> I think the first guy to use SystemPing word was [@Thunder33345](https://github.com/Thunder33345) ([see here](https://github.com/HelloZeroNet/ZeroNet/pull/1430#issuecomment-390461232)). Basically, the idea was the following:
 >
 > The problem is: we need to detect which peers have the plugin. We can't ask them whether they have it, because it would break anonymity. Secondly: `hasThisPlugin` command would be handled by the plugin itself, so it wouldn't be known by other peers! Banpoints. Oops.
 >
