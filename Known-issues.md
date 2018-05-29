@@ -6,6 +6,8 @@ Now see what happens if **A** wants to broadcast a message. Pretend he chooses *
 
 Now pretend that most peers don't have the plugin. E.g. **B**, **C**, **D**, **E**, **F**, etc. Now **A** wants to broadcast a message. Pretend he (randomly) chooses **B**, **C**, **D**, **E** and **F**. Those peers don't have the plugin and don't know how to broadcast message to others. So **A** is now the only peer who has the message. Oops.
 
+Currently this is fixed by making a site called "hub", to/from which messages are sent/received. The hub is downloaded by the main site (called "merger site") only if the plugin is enabled (see `serverInfo` docs). See also: [[Tutorials ‐ Hubs]].
+
 > ### The story of "SystemPing" name
 >
 > I think the first guy to use SystemPing word was [@Thunder33345](https://github.com/Thunder33345) ([see here](https://github.com/HelloZeroNet/ZeroNet/pull/1430#issuecomment-390461232)). Basically, the idea was the following:
