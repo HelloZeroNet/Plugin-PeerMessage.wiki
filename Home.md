@@ -13,6 +13,7 @@
 ## Docs
 
 - [[External API]]
+- [[Internals]]
 
 
 ## Who's using **PeerMessage**. Implementation examples
