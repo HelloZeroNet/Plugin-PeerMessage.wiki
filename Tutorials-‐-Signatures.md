@@ -28,6 +28,8 @@ function sendMessage(text) {
 
 zeroFrame.onRequest = function(cmd, message) {
     if(cmd == "peerReceive") {
+        zeroFrame.cmd("peerValid", [message.params.hash]); // This message is valid - broadcast it to other peers
+
         let text = message.params.message; // Get message itself
         let identityAddress = message.params.signed_by; // and identity address
         console.log(identityAddress + ":", text); // and print them
@@ -53,6 +55,8 @@ function sendMessage(text) {
 
 zeroFrame.onRequest = function(cmd, message) {
     if(cmd == "peerReceive") {
+        zeroFrame.cmd("peerValid", [message.params.hash]);
+
         let text = message.params.message;
         let identityAddress = message.params.signed_by;
         console.log(identityAddress + ":", text);
@@ -92,6 +96,8 @@ function sendMessage(text) {
 
 zeroFrame.onRequest = function(cmd, message) {
     if(cmd == "peerReceive") {
+        zeroFrame.cmd("peerValid", [message.params.hash]);
+
         let text = message.params.message;
         let userName = message.params.cert; // get ZeroID
         console.log(userName + ":", text); // and show it instead of identity address
