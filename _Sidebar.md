@@ -9,5 +9,5 @@
   - [[Signatures|Tutorials ‐ Signatures]]
   - [[Hubs|Tutorials ‐ Hubs]]
 - Implementation examples
-  - [KxoID](https://github.com/krixano/KxoNetwork)
   - [[IPX]]
+  - [KxoID](https://github.com/krixano/KxoNetwork)
