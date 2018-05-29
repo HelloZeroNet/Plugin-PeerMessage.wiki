@@ -62,4 +62,37 @@ Now you will be asked to log in to ZeroID, and when you do, you can send message
 
 ## Usernames
 
-Now let's show usernames instead of identity addresses. To do so, we must add another property to [[p2p.json]]:
+Now let's show usernames instead of identity addresses.
+
+1. To do so, we must add another property to [[p2p.json]]:
+
+```json
+{
+    "filter": ".*",
+    "cert_signers": {
+        "zeroid.bit": ["1iD5ZQJMNXu43w1qLB8sfdHVKppVMduGz"]
+    }
+}
+```
+
+If you're going to support kaffie.id and other ID providers, add them as well.
+
+2. Now change `test.js` again:
+
+```javascript
+zeroFrame = new ZeroFrame();
+
+zeroFrame.cmd("certSelect", [["zeroid.bit"]]);
+
+function sendMessage(text) {
+    zeroFrame.cmd("peerBroadcast", {text, privatekey: false});
+}
+
+zeroFrame.onRequest = function(cmd, message) {
+    if(cmd == "peerReceive") {
+        let text = message.params.message;
+        let userName = message.params.cert; // get ZeroID
+        console.log(userName + ":", text); // and show it instead of identity address
+    }
+}
+```
