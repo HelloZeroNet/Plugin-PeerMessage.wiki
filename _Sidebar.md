@@ -5,8 +5,9 @@
   - [[p2p.json]]
 - [[Known issues]]
 - Tutorials
-  - [[Hubs|Tutorials ‐ Hubs]]
-  - [[Signatures|Tutorials ‐ Signatures]]
   - [[Simple chat|Tutorials ‐ Simple chat]]
+  - [[Signatures|Tutorials ‐ Signatures]]
+  - [[Hubs|Tutorials ‐ Hubs]]
 - Implementation examples
-  - [[IPX]]
+  - [KxoID](https://github.com/krixano/KxoNetwork) - [@krixano](https://github.com/krixano)
+  - [[IPX]] - @Git Center aka [@imachug](https://github.com/imachug)
