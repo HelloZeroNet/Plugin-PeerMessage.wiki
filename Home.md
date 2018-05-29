@@ -13,3 +13,9 @@
 ## Docs
 
 - [[External API]]
+
+
+## Who's using **PeerMessage**. Implementation examples
+
+- [[IPX]] - @Git Center aka [@imachug](https://github.com/imachug)
+- [KxoID](https://github.com/krixano/KxoNetwork) - [@krixano](https://github.com/krixano)
