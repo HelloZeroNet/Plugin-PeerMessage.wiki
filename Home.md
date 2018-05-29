@@ -5,4 +5,4 @@
 
 ## Tutorials
 
-1. [[Tutorials ‐ Simple chat|Simple chat]] - This will help you create a simple chat using **PeerMessage** plugin.
+1. [[Simple chat|Tutorials ‐ Simple chat]] - This will help you create a simple chat using **PeerMessage** plugin.
