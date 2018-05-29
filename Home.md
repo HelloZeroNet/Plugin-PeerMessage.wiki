@@ -14,6 +14,7 @@
 
 - [[External API]]
 - [[Internals]]
+- [[p2p.json]]
 
 
 ## Who's using **PeerMessage**. Implementation examples
