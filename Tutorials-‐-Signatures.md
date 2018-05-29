@@ -59,3 +59,7 @@ zeroFrame.onRequest = function(cmd, message) {
 ```
 
 Now you will be asked to log in to ZeroID, and when you do, you can send messages with your ZeroID auth address (e.g. `1Cy3ntkN2GN9MH6EaW6eHpi4YoRS2nK5Di` - `gitcenter@zeroid.bit`, not `1PYMrwZdN79PCEvjZXo6kyfPYCc2E3AFQR` - some random string).
+
+## Usernames
+
+Now let's show usernames instead of identity addresses. To do so, we must add another property to [[p2p.json]]:
