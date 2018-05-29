@@ -1,4 +1,4 @@
-[[Home]]
+- [[Home]]
 - Docs
   - [[External API]]
   - [[Internals]]
