@@ -41,7 +41,7 @@ function sendMessage(text) {
 
 *When ZeroHello is opened, it automatically joins main channel of all sites. It means that it will receive all updates on all sites, allowing it to show when a site is deleted, downloaded or updated.*
 
-This brings another problem: ZeroHello would also receive all `peerReceive` messages. So it will receive *all* messages, which is a) slow, b) unsecure. **PeerMessage** has a fix for this: `peerReceive` channel. So techinacally you would only receive messages if you join `peerReceive` channel. **PeerMessage** plugin makes this easy: if [[p2p.json]] file exists, the channel will be joined automatically.
+This brings another problem: ZeroHello would also receive all `peerReceive` messages. So it will receive *all* messages, which is a) slow, b) unsecure. **PeerMessage** has a fix for this: `peerReceive` channel. So technically you would only receive messages if you join `peerReceive` channel. **PeerMessage** plugin makes this easy: if [[p2p.json]] file exists, the channel will be joined automatically.
 
 So, the simpliest solution is: just create empty [[p2p.json]] in merger site's root, like this:
 
